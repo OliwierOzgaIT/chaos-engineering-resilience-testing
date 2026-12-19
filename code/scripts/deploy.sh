@@ -28,7 +28,7 @@ echo "Configuring Docker permissions for chaosuser..."
 sudo usermod -aG docker chaosuser
 
 echo "Pulling Pumba chaos tool and NGINX victim container..."
-sudo docker pull gaiaadm/pumba
-sudo docker pull nginx:latest
+sudo docker pull gaiaadm/pumba:1.6.0
+sudo docker pull nginx:1.30.9
 
 echo "--- Setup Complete! Please log out and log back in for group changes to take effect. ---"
